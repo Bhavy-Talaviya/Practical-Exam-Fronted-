@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>3x2 Layout Flex & Grid</title>
+
+    <style>
+        .container-flex {
+            display: flex;
+            flex-wrap: wrap;
+            width: 600px;
+            margin-bottom: 40px;
+        }
+
+        .box {
+            width: 200px;
+            height: 120px;
+            color: white;
+            font-size: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box:nth-child(1) { background: red; }
+        .box:nth-child(2) { background: blue; }
+        .box:nth-child(3) { background: green; }
+        .box:nth-child(4) { background: orange; }
+        .box:nth-child(5) { background: purple; }
+        .box:nth-child(6) { background: teal; }
+
+        .container-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(2, 150px);
+            gap: 10px;
+            width: 600px;
+        }
+
+        .item {
+            color: white;
+            font-size: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .item:nth-child(1) { background: red; }
+        .item:nth-child(2) { background: blue; }
+        .item:nth-child(3) { background: green; }
+        .item:nth-child(4) { background: orange; }
+        .item:nth-child(5) { background: purple; }
+        .item:nth-child(6) { background: teal; }
+
+    </style>
+</head>
+<body>
+
+    <h2>3x2 Layout using Flexbox</h2>
+    <div class="container-flex">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+    </div>
+
+    <h2>3x2 Layout using CSS Grid</h2>
+    <div class="container-grid">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+    </div>
+
+</body>
+</html>
